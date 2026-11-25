@@ -1,0 +1,19 @@
+Honest client:
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+
+Forged MAC:
+accepted 4/20 runs
+
+Honest client:
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+  TTP accepted: True | client verdict: ACCEPT
+
+Forged MAC:
+accepted 2/25 runs

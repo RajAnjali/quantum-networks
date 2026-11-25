@@ -18,17 +18,21 @@
 
 1. Client receives secret token C from TTP and merchant id M from Merchant.
 
-2. TTP generates random bitstring b and basis string B, both of length l. TTP encodes j-th element of b in the basis determined by j-th element of B.  
+2. TTP generates random bitstring b and basis string B, both of length l. 
 
-3. TTP sends the encoded quantum state P to client.
+3. TTP encodes j-th element of b in the basis determined by j-th element of B.  
 
-4. Client calculates message authentication code m = MAC(C, M) and uses it to measure state P to obtain the result k. 
+4. TTP sends the encoded quantum state P to client.
 
-5. Client sends public id C_id and measurement result k to Merchant
+5. Client calculates message authentication code m = MAC(C, M) 
 
-6. Merchant sends {C_id, k, M} to TTP
+6. Client uses m to measure state P to obtain the result k. 
 
-7. TTP authorizes the transaction iff k_j = b_j when m_j = B_j
+7. Client sends public id C_id and measurement result k to Merchant
+
+8. Merchant sends {C_id, k, M} to TTP
+
+9. TTP authorizes the transaction iff k_j = b_j when m_j = B_j
 
 
 Reference: https://arxiv.org/pdf/2305.14504 

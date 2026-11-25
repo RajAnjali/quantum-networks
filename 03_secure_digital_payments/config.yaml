@@ -1,0 +1,35 @@
+stacks: 
+  - name: TTP
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+      
+  - name: Client
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+  
+  - name: Merchant
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+
+links:
+  - stack1: TTP
+    stack2: Client
+    typ: perfect
+    cfg: 
+      state_delay: 1000 #nanosecs
+
+clinks:
+  - stack1: Merchant
+    stack2: Client
+    typ: default
+    cfg: 
+      delay: 100 #nanosecs
+
+  - stack1: Merchant
+    stack2: TTP
+    typ: default
+    cfg: 
+      delay: 100 #nanosecs
