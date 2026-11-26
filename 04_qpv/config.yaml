@@ -1,0 +1,35 @@
+stacks: 
+  - name: Verfier0
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+      
+  - name: Verfier1
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+  
+  - name: Prover
+    qdevice_typ: generic
+    qdevice_cfg: 
+      num_qubits: 20
+
+links:
+  - stack1: Verfier0
+    stack2: Prover
+    typ: perfect
+    cfg: 
+      state_delay: 1000 #nanosecs
+
+clinks:
+  - stack1: Verfier0
+    stack2: Prover
+    typ: default
+    cfg: 
+      delay: 100 #nanosecs
+
+  - stack1: Verfier1
+    stack2: Prover
+    typ: default
+    cfg: 
+      delay: 100 #nanosecs

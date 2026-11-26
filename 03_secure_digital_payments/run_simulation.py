@@ -1,6 +1,4 @@
-import logging
 import os
-import numpy
 
 from squidasm.run.stack.config import StackNetworkConfig
 from squidasm.run.stack.run import run

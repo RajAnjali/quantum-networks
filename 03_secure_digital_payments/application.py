@@ -17,7 +17,7 @@ def mac_bits(secret: bytes, merchant_id: str, length: int) -> list[int]:
     return bits[:length]
 
 def measure_in_basis(q: Qubit, basis_bit: int):
-    if basis_bit == 0:
+    if basis_bit == 1:
         q.H()
     return q.measure()
 
